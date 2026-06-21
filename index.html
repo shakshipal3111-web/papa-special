@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Father's Day Papa ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+}
+
+.page{
+    width:100%;
+    height:100vh;
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:25px;
+    color:white;
+}
+
+.active{
+    display:flex;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+p{
+    max-width:850px;
+    font-size:21px;
+    line-height:1.8;
+}
+
+img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid white;
+    box-shadow:0 0 20px white;
+    margin-bottom:20px;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#1e3c72;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.heart{
+    font-size:80px;
+    animation:beat 1s infinite;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Page 1 -->
+<div class="page active" id="page1">
+    <h1>❤️ Happy Father's Day Papa ❤️</h1>
+    <p>
+        Welcome to this special surprise made with love for the most amazing father in the world.
+    </p>
+    <button onclick="showPage(2)">Next ➜</button>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="page2">
+    <h1>👨 My Dear Papa 👨</h1>
+    <img src="father.jpeg" alt="Papa Photo">
+    <p>You are my superhero and my greatest inspiration.</p>
+    <button onclick="showPage(3)">Next ➜</button>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="page3">
+    <h1>🦸 My First Hero</h1>
+    <p>
+        Dad, you are my first hero and my biggest inspiration. Your guidance and love have always shown me the right path.
+    </p>
+    <button onclick="showPage(4)">Next ➜</button>
+</div>
+
+<!-- Page 4 -->
+<div class="page" id="page4">
+    <h1>📚 My Best Teacher</h1>
+    <img src="gouri.jpeg" alt="Papa Photo">
+    <p>
+        You taught me honesty, kindness, discipline, and hard work. Every lesson you gave me is a treasure in my life.
+    </p>
+    <button onclick="showPage(5)">Next ➜</button>
+</div>
+
+<!-- Page 5 -->
+<div class="page" id="page5">
+    <h1>💪 My Greatest Supporter</h1>
+    <p>
+        Whenever I faced difficulties, you stood beside me. Your encouragement has always given me strength and confidence.
+    </p>
+    <button onclick="showPage(6)">Next ➜</button>
+</div>
+
+<!-- Page 6 -->
+<div class="page" id="page6">
+    <h1>🌟 Special Memories</h1>
+    <p>
+        Every moment spent with you is precious. Your smile, your advice, and your care have created beautiful memories.
+    </p>
+    <button onclick="showPage(7)">Next ➜</button>
+</div>
+
+<!-- Page 7 -->
+<div class="page" id="page7">
+    <h1>💖 Why You Are Special</h1>
+    <img src="ne.jpeg" alt="Papa Photo">
+    <p>
+        You are not only my father but also my role model and best friend. Your love inspires me every day.
+    </p>
+    <button onclick="showPage(8)">Next ➜</button>
+</div>
+
+<!-- Page 8 -->
+<div class="page" id="page8">
+    <h1>🙏 Thank You Message</h1>
+    <p>
+        Dear Dad,<br><br>
+        Thank you for every sacrifice you made for our family. Thank you for always putting our happiness before yours.
+        Your love and care mean everything to me.
+    </p>
+    <button onclick="showPage(9)">Next ➜</button>
+</div>
+
+<!-- Page 9 -->
+<div class="page" id="page9">
+    <h1>🤝 My Promise</h1>
+    <p>
+        I promise to make you proud, respect your values, and always remember the lessons you taught me.
+        I will always be grateful for your support.
+    </p>
+    <button onclick="showPage(10)">Next ➜</button>
+</div>
+
+<!-- Page 10 -->
+<div class="page" id="page10">
+    <div class="heart">❤️</div>
+    <h1>I LOVE YOU DAD</h1>
+    <p>
+        Thank you for being my hero, my guide, and my biggest supporter.<br><br>
+        Happy Father's Day Papa! ❤️
+    </p>
+    <button onclick="showPage(1)">Start Again 🔄</button>
+</div>
+
+<script>
+function showPage(pageNumber){
+    let pages = document.querySelectorAll(".page");
+
+    pages.forEach(function(page){
+        page.classList.remove("active");
+    });
+
+    document.getElementById("page" + pageNumber)
+    .classList.add("active");
+}
+</script>
+
+</body>
+</html>
